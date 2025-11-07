@@ -1,0 +1,233 @@
+(footprint "B150Q13F - schottky diode"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "B150Q-13-F-5")
+	(tags "Schottky Diode")
+	(property "Reference" "D**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "993cd7f6-21f2-464d-b0f5-777a8be50af2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "B150Q13F - schottky diode"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "5fe8db41-fbad-4128-8846-a93efc07032c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8de13bbc-8d3d-4e77-941e-86cdf703fe7a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ee960545-ef30-4a6c-b01d-ded1d14d398e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -3.8 0)
+		(end -3.8 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2a4171fc-e887-4890-b4b9-d3dc9bf30020")
+	)
+	(fp_line
+		(start -3.7 0)
+		(end -3.7 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bbe33bbe-bfb9-41ee-afaf-12bbfffa4082")
+	)
+	(fp_line
+		(start -2 -1.303)
+		(end 2 -1.303)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "17f4857b-7957-4980-9675-b71863631f4c")
+	)
+	(fp_line
+		(start 2 1.302)
+		(end -2 1.302)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1d27d366-f410-4cff-a90f-c62d22468fa9")
+	)
+	(fp_arc
+		(start -3.8 0)
+		(mid -3.75 -0.05)
+		(end -3.7 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "be57526f-882b-4c84-ad1b-7b685faaf5ae")
+	)
+	(fp_arc
+		(start -3.7 0)
+		(mid -3.75 0.05)
+		(end -3.8 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bbb9e267-6dcd-42c3-8159-bb00ba4e9ee6")
+	)
+	(fp_line
+		(start -4.25 -2.303)
+		(end 4.25 -2.303)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "17d34d68-e17a-4797-8893-f27eaec05fb3")
+	)
+	(fp_line
+		(start -4.25 2.302)
+		(end -4.25 -2.303)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "553e9c8f-84b2-42bf-a985-02c36788f027")
+	)
+	(fp_line
+		(start 4.25 -2.303)
+		(end 4.25 2.302)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "04b60c54-00c9-4ea2-b792-f1c7a8f2fc67")
+	)
+	(fp_line
+		(start 4.25 2.302)
+		(end -4.25 2.302)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "893bd04b-e1a0-4ee2-a6cc-937ce5ea3509")
+	)
+	(fp_line
+		(start -2.15 -1.303)
+		(end -2.15 1.302)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "61794e15-43a2-4198-8747-578d2576e581")
+	)
+	(fp_line
+		(start -2.15 1.302)
+		(end 2.15 1.302)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "64ef2b05-ecb6-40b9-82a7-5ee273db8979")
+	)
+	(fp_line
+		(start 2.15 -1.303)
+		(end -2.15 -1.303)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e59cf61e-09e0-44a7-a94a-6bf7d57aabee")
+	)
+	(fp_line
+		(start 2.15 1.302)
+		(end 2.15 -1.303)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8ff54dd2-8167-424b-8330-8ac2c31e8a34")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "b79e5d02-171a-40b2-81bb-719df2d8ad90")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2 0 90)
+		(size 1.7 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fc1bea3f-144d-4914-abbe-2b2206a6e89d")
+	)
+	(pad "2" smd rect
+		(at 2 0 90)
+		(size 1.7 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6ad7f565-7af9-4294-97a4-99ec71519dc8")
+	)
+	(embedded_fonts no)
+	(model "B150Q-13-F.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
